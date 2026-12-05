@@ -1,12 +1,12 @@
 name = "AMDH-Mine"
 author = "Lukider228"
-version = "1.0.18"
+version = "1.0.19"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c8a2b580d7496050bbd82ba5971ee6e425d31e9eb172641e381f55ef72631a56"
+hash = "6ac70881e71fc4fb94a6a04ad88c82493a13a2a0dc24a801033a4b294abe6108"
 
 [versions]
 minecraft = "1.21.1"

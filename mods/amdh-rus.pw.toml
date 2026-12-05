@@ -1,9 +1,9 @@
-filename = 'amdh-rus-1.0.8.jar'
+filename = 'amdh-rus-1.0.9.jar'
 name = 'AMDH-Mine: русификатор'
 side = 'client'
 
 [download]
-hash = '90e0ec4fdaac166356a4ebb6a2ae5028d86aba0b9887ee22c5c2c5e884db87dd2d89bc992b1a17d69b28b1e97f3843912e4fc90395d6087654f8eaa08b1477dc'
+hash = '547369a8edfb4d1a4d24e7f8bdc1d60355b67a9cefb70f53c41ab944146c128458ec7e6c96920692df4bb4c59e1af0561a01b49675bae19ce387243f280bd64f'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://lukider228.github.io/AMDH-Mine-pack/files/amdh-rus-1.0.8.jar'
+url = 'https://lukider228.github.io/AMDH-Mine-pack/files/amdh-rus-1.0.9.jar'
