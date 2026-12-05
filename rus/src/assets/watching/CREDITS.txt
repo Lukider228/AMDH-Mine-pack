@@ -1,0 +1,7 @@
+Ресурсы в assets/watching, а также disc_fragment_5.json, particle/glint.png,
+звуки entity/armorstand/break*.ogg и строки ключей config.*, sign.*,
+advancements.ftf.*, watchingSkin.*, chat.* и subtitle.* в assets/minecraft/lang
+взяты без изменений из From The Fog 1.9.4 (https://modrinth.com/mod/from-the-fog).
+Авторы: Lunar Eclipse Studios. Лицензия: CC BY-NC-SA 4.0
+(https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Эта часть распространяется на тех же условиях, некоммерчески.

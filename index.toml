@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/amdh-rus.pw.toml"
-hash = "78acc3ec453a36a5734a4c779c0809aada838cb558dc2436b594a12cf8d5e60b"
+hash = "2cbf3d3b5b8c6e1b70ea3ae48bed49a57e77c0d723f7b1c17868e303e358b801"
 metafile = true
 
 [[files]]
